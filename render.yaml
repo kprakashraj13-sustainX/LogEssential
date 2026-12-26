@@ -15,6 +15,8 @@ services:
         value: 720
       - key: OFFLINE_MODE
         value: true
+      - key: DEMO_MODE
+        value: true
       - key: PRIVACY_MASKING_DEFAULT
         value: true
       - key: CORS_ORIGINS
