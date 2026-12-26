@@ -1,0 +1,28 @@
+<Events>
+  <Event>
+    <Timestamp>2026-12-08T01:18:45Z</Timestamp>
+    <SourceSystem>win-dc-01</SourceSystem>
+    <SourceType>server</SourceType>
+    <EventID>4625</EventID>
+    <ActorUser>admin_ops</ActorUser>
+    <SrcIP>198.51.100.42</SrcIP>
+    <DstIP>10.10.1.5</DstIP>
+    <DstPort>3389</DstPort>
+    <Status>failed</Status>
+    <Severity>high</Severity>
+    <Message>Windows RDP logon failure: bad password count exceeded threshold</Message>
+  </Event>
+  <Event>
+    <Timestamp>2026-12-08T09:05:11Z</Timestamp>
+    <SourceSystem>win-dc-01</SourceSystem>
+    <SourceType>server</SourceType>
+    <EventID>4624</EventID>
+    <ActorUser>vikram.rao</ActorUser>
+    <SrcIP>10.14.1.12</SrcIP>
+    <DstIP>10.10.1.5</DstIP>
+    <DstPort>445</DstPort>
+    <Status>success</Status>
+    <Severity>normal</Severity>
+    <Message>Interactive workstation Kerberos authentication succeeded</Message>
+  </Event>
+</Events>

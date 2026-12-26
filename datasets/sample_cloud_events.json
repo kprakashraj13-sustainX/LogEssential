@@ -1,0 +1,41 @@
+[
+  {
+    "timestamp": "2026-12-08T00:12:04Z",
+    "source_system": "cloud-iam-prod",
+    "source_type": "cloud",
+    "event_type": "AssumeRole",
+    "actor": "rahul.sharma",
+    "src_ip": "185.220.101.45",
+    "dst_ip": "10.20.4.12",
+    "dst_port": 443,
+    "status": "success",
+    "severity": "high",
+    "message": "Privileged IAM role AdminAuditRole assumed from unusual external IP at midnight"
+  },
+  {
+    "timestamp": "2026-12-08T00:14:20Z",
+    "source_system": "db-finance-01",
+    "source_type": "database",
+    "event_type": "BulkExport",
+    "actor": "rahul.sharma",
+    "src_ip": "10.20.4.12",
+    "dst_ip": "10.20.9.5",
+    "dst_port": 5432,
+    "status": "success",
+    "severity": "critical",
+    "message": "Unusual bulk SELECT export of 45,200 customer_records rows outside business hours"
+  },
+  {
+    "timestamp": "2026-12-08T11:30:00Z",
+    "source_system": "cloud-iam-prod",
+    "source_type": "cloud",
+    "event_type": "TokenRefresh",
+    "actor": "ananya.verma",
+    "src_ip": "10.14.3.19",
+    "dst_ip": "10.20.4.12",
+    "dst_port": 443,
+    "status": "success",
+    "severity": "normal",
+    "message": "Routine OAuth token refresh for dashboard service"
+  }
+]

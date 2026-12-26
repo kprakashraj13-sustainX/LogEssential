@@ -1,0 +1,5 @@
+timestamp,source_system,source_type,actor_user,src_ip,dst_ip,dst_port,action,status,severity,message
+2026-12-08T02:41:09Z,fw-branch-02,firewall,svc_backup,192.168.40.15,91.199.212.52,8080,OUTBOUND_CONN,blocked,high,Blocked suspicious outbound C2 beacon attempt on port 8080
+2026-12-08T08:45:12Z,db-hr-01,database,arjun.mehta,10.14.2.30,10.20.9.8,5432,DB_LOGIN,success,normal,Standard morning database connection established
+2026-12-08T08:49:55Z,db-hr-01,database,unknown_user,203.0.113.77,10.20.9.8,5432,DB_LOGIN,failed,warning,Invalid credentials supplied for PostgreSQL role postgres
+2026-12-08T12:10:00Z,app-web-01,application,kavya.iyer,10.14.1.90,10.20.2.14,8443,API_CALL,success,normal,Report export endpoint called successfully

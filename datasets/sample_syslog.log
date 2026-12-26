@@ -1,0 +1,10 @@
+2026-12-08T00:08:12Z auth-srv-01 sshd[4412]: Failed password for invalid user rahul.sharma from 185.220.101.45 port 51922 ssh2
+2026-12-08T00:08:19Z auth-srv-01 sshd[4412]: Failed password for rahul.sharma from 185.220.101.45 port 51924 ssh2
+2026-12-08T00:08:25Z auth-srv-01 sshd[4412]: Failed password for rahul.sharma from 185.220.101.45 port 51929 ssh2
+2026-12-08T00:08:31Z auth-srv-01 sshd[4412]: Failed password for rahul.sharma from 185.220.101.45 port 51935 ssh2
+2026-12-08T00:08:40Z auth-srv-01 sshd[4412]: Accepted password for rahul.sharma from 185.220.101.45 port 51940 ssh2
+2026-12-08T00:09:15Z fw-edge-01 kernel: DENY OUTBOUND src=10.14.2.88 dst=45.133.1.99 dpt=4444 proto=TCP user=rahul.sharma bytes=482100
+2026-12-08T00:10:02Z app-core-02 systemd[1]: Unexpected service restart: payment-gateway.service exited with status=137
+2026-12-08T09:15:10Z auth-srv-01 sshd[5102]: Accepted publickey for priya.nair from 10.14.1.24 port 44120 ssh2
+2026-12-08T09:22:04Z fw-edge-01 kernel: ALLOW HTTPS src=10.14.1.24 dst=172.16.0.10 dpt=443 proto=TCP user=priya.nair bytes=12400
+2026-12-08T10:05:33Z app-core-01 nginx: 200 GET /api/v1/health from 10.14.1.15 latency=12ms

@@ -1,0 +1,5 @@
+@import "./styles/theme.css";
+@import "./styles/shell.css";
+@import "./styles/workspace.css";
+/* biome-ignore lint/suspicious/noUnknownAtRules: Tailwind 3 processes utilities. */
+@tailwind utilities;

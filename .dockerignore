@@ -1,0 +1,10 @@
+**
+!backend/
+!backend/app/
+!backend/app/**/*.py
+!backend/requirements.txt
+!machine-learning/
+!machine-learning/**/*.py
+!machine-learning/models/isolation_forest.pkl
+!datasets/
+!datasets/sample_*

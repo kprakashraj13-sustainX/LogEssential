@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: logessential-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: logessential-db
+          property: connectionString
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: 720
+      - key: OFFLINE_MODE
+        value: true
+      - key: PRIVACY_MASKING_DEFAULT
+        value: true
+      - key: CORS_ORIGINS
+        sync: false
+
+databases:
+  - name: logessential-db
+    databaseName: logessential
+    user: logessential
